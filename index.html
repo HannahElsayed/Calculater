@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project6-css</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="back">
+        <div id="display">0</div>
+        <div class="around">
+     <div class="card1" onclick="clearDisplay()"><p>AC</p></div>
+     <div class="card1" onclick="deleteLast()"><p>DE</p></div>
+     <div class="card1" onclick="appendToDisplay('.')"><p>.</p></div>
+     <div class="card1" onclick="appendToDisplay('/')"><p>/</p>
+     </div></div>
+       <div class="around">
+     <div class="card2" onclick="appendToDisplay('7')"><p>7</p></div>
+     <div class="card2" onclick="appendToDisplay('8')"><p>8</p></div>
+     <div class="card2" onclick="appendToDisplay('9')"><p>9</p></div>
+     <div class="card2" onclick="appendToDisplay('*')"><p>x</p>
+     </div></div>
+       <div class="around">
+     <div class="card3" onclick="appendToDisplay('4')"><p>4</p></div>
+     <div class="card3" onclick="appendToDisplay('5')"><p>5</p></div>
+     <div class="card3" onclick="appendToDisplay('6')"><p>6</p></div>
+     <div class="card3" onclick="appendToDisplay('-')"><p>-</p>
+     </div></div>
+       <div class="around">
+     <div class="card4" onclick="appendToDisplay('1')"><p>1</p></div>
+     <div class="card4" onclick="appendToDisplay('2')"><p>2</p></div>
+     <div class="card4" onclick="appendToDisplay('3')"><p>3</p></div>
+     <div class="card4" onclick="appendToDisplay('+')"><p>+</p>
+     </div></div>
+      <div class="around">
+     <div class="card5" onclick="appendToDisplay('00')"><p>00</p></div>
+     <div class="card5" onclick="appendToDisplay('0')"><p>0</p></div>
+     <div id="last" class="card5" onclick="calculateResult()"><p>=</p></div>
+      </div>
+      </div>
+      <script src="script.js"></script>
+</body>
+</html>
